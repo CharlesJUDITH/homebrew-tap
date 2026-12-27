@@ -1,14 +1,14 @@
 class Omlxtop < Formula
   desc "See live what oMLX is doing on your Mac"
   homepage "https://github.com/CharlesJUDITH/omlxtop"
-  url "https://github.com/CharlesJUDITH/omlxtop/releases/download/v0.1.0/omlxtop_0.1.0_darwin_arm64.zip"
-  version "0.1.0"
-  sha256 "c051230a787bdbd0785246e6732cea7d3fce4b16dbd0ff918a303dfffc687cd8"
+  url "https://github.com/CharlesJUDITH/omlxtop/releases/download/v0.1.1/omlxtop_0.1.1_darwin_arm64.zip"
+  version "0.1.1"
+  sha256 "24c83e0cd71e753a9e654b469d08c937dcdc9b2337606a3817befa4717de15f7"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/CharlesJUDITH/omlxtop/releases/download/v0.1.0"
-    sha256 cellar: :any_skip_relocation, all: "0f16d015d1d806fcd35ec2a9f7d73ba9803d98a6f9f18aa9c458d09178a5b2ef"
+    root_url "https://github.com/CharlesJUDITH/omlxtop/releases/download/v0.1.1"
+    sha256 cellar: :any_skip_relocation, all: "8006a766b7c2eff490c09b647b2cf38afb3dd60218ec6c5a64831b4db0a4019b"
   end
 
   depends_on arch: :arm64
